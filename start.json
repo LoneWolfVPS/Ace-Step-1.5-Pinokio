@@ -1,0 +1,13 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "venv": "env",
+        "path": "app",
+        "message": "python gradio_demo.py --device cpu",
+        "on": [{ "event": "/http:\\/\\/[0-9.]+:7860/", "done": true }]
+      }
+    }
+  ]
+}
